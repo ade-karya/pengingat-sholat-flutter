@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_description">Menampilkan waktu sholat wajib berikutnya</string>
+    <string name="widget_next_label">SHOLAT BERIKUTNYA</string>
+    <string name="widget_placeholder">—</string>
+</resources>
