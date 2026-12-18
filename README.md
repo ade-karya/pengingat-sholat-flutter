@@ -61,7 +61,9 @@ flutter run
 
 ## Merilis (Android & iPhone)
 
-Alur otomatis ada di `.github/workflows/release-mobile.yml`:
+Alur otomatis ada di `tool/ci/release-mobile.yml` (salin ke
+`.github/workflows/release-mobile.yml`; push berkas workflow membutuhkan token
+GitHub dengan scope `workflow`):
 
 1. Push repo ke GitHub, lalu buat tag versi:
 
